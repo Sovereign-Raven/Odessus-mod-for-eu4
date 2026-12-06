@@ -182,3 +182,11 @@
  odessus_flavor_pol.3.t: "Holy Crown Retrieved!"
  odessus_flavor_pol.3.d: "In 1440, a noblewoman of Queen Elizabeth of Luxembourg, Helene Kottaner stole the Hungarian Crown on the queen's command to secure it for the queen's son, Ladislaus Posthumous. This forced the Hungarian nobility to crown a new ruler with a replacement crown; one obviously less prestigious than Hungary's royal crown. \nOne could have bought back the crown with a whole fortune, but [Root.Monarch.GetName] has fought joustly and looked everywhere in Austria to retrieve it. \n\nWith Austria Proper under our control, the Germans simply could not hide the holy artifact any longer. The crown in our possession means Poland's ruler can finally be crowned with it, signifying that the personal union between Poland and Hungary is real and unshakeable."
  odessus_flavor_pol.3.a: "Let us crown [Root.Monarch.GetName]!"
+
+ odessus_hungarian_events.1.t: "John Hunyadi Takes Command"
+ odessus_hungarian_events.1.d: "Following Hungary's break from Warsaw, the renowned Voivode of Transylvania, John of Hunyad, has returned to serve the Hungarian realm directly. With the crown currently in a regency, his veteran leadership on the battlefield stands ready to defend our borders."
+ odessus_hungarian_events.1.a: "Welcome back, Turk-slayer!"
+ odessus_hungarian_events.1.a.tt: "§YJános Hunyadi§! (4/4/4/1) becomes available for duty."
+
+ HPC: "Hungarian-Polish Commonwealth"
+ HPC_ADJ: "Hungarian-Polish"

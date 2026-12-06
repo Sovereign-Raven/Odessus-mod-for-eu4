@@ -203,6 +203,11 @@ country_event = {
                 manuever = 4
                 siege = 1
             }
+            country_event = {
+                id = odessus_hungarian_events.1
+                days = 30
+            }
+            set_country_flag = hun_hunyadi_returned
         }
         set_country_flag = jagiellon_event_3_done
     }
