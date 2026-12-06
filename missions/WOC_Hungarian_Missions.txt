@@ -1267,7 +1267,7 @@ woc_hun_second_branch = {
 			}
 		}
 		ai_weight = {
-			factor = 500	#AI HUngary should WANT to survive against the Ottoman threat
+			factor = 500	#AI Hungary should WANT to survive against the Ottoman threat
 		}
 	}
 	
