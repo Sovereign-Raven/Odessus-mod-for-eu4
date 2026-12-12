@@ -226,7 +226,7 @@ country_decisions = {
 						primary_culture = hungarian
 					}
 				}
-				override_country_name = LPC
+				override_country_name = HPC
 				set_country_flag = is_LPC_flag
 			}
 			else = { restore_country_name = yes }

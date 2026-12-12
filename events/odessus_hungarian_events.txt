@@ -1,0 +1,20 @@
+namespace = odessus_hungarian_events
+
+country_event = {
+    id = odessus_hungarian_events.1
+    title = odessus_hungarian_events.1.t
+    desc = odessus_hungarian_events.1.d
+    picture = MILITARY_CAMP_eventPicture
+
+    is_triggered_only = yes
+
+    trigger = {
+        tag = HUN
+        has_country_flag = hun_hunyadi_returned
+    }
+
+    option = {
+        name = odessus_hungarian_events.1.a
+        custom_tooltip = odessus_hungarian_events.1.a.tt
+    }
+}
